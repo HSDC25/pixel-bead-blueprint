@@ -10,7 +10,7 @@
 > pixel-bead-blueprint/
 > ├── SKILL.md            ← 技能入口
 > ├── package.json        ← 版本、模块类型与许可证
-> ├── LICENSE.md          ← MIT 许可证
+> ├── LICENSE.md          ← MITNC-1.0 许可证
 > ├── SIGNATURE.md       ← 内嵌签名与证书
 > ├── VERIFY.md          ← 验签与重签说明
 > ├── skill-card.md      ← 权限与验证状态
