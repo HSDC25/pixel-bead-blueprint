@@ -5,7 +5,7 @@
 - 零第三方运行时依赖（只用 `node:` 内置模块）
 - 零二进制、运行时不联网、只写输出目录
 - Agent Skill 规范：`SKILL.md` + `scripts/` + `references/` + `assets/`
-- 当前版本 **v1.5.3**，技能包 **27 个文件**（MIT）
+- 当前版本 **v1.5.3**，技能包 **27 个文件**（MITNC-1.0）
 - 兼容支持 skills 的智能体；本赛事使用华为云码道 CodeArts
 
 ## 安装
@@ -194,7 +194,7 @@ pixel-bead-blueprint/
         ├── VERIFY.md                验签、LF/CRLF 与重签说明
         ├── skill-card.md            权限矩阵 / 风险 / 验证状态
         ├── package.json
-        ├── LICENSE.md                MIT 许可证
+        ├── LICENSE.md                MITNC-1.0 许可证
         ├── assets/                  上手指南 + 哈希 + 示例
         ├── references/              算法 / 辅导协议 / 5 套色盘
         ├── scripts/                 CLI + 回归测试 + 样张载体
@@ -208,5 +208,5 @@ pixel-bead-blueprint/
 
 ## 许可
 
-代码与文档：MIT（见仓库根目录 `LICENSE` 与技能包内 `LICENSE.md`）。
+代码与文档：[MITNC-1.0（MIT + NO CLAUDE）](https://github.com/the-shop/mitnc)（见仓库根目录 `LICENSE` 与技能包内 `LICENSE.md`）。
 色盘数据：MARD / Perler / Artkal 公开品牌标准，来源逐条列于 `references/palette-sources.md`。
